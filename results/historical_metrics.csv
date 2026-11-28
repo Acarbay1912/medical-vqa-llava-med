@@ -1,0 +1,10 @@
+split,model,subset,n,metric,value_percent
+validation,zero-shot,closed_and_mc,1120,accuracy,50.82
+validation,small_LoRA,closed_and_mc,1120,accuracy,71.70
+validation,full_LoRA,closed_and_mc,1120,accuracy,79.91
+test,full_LoRA,closed_and_mc,1400,accuracy,81.86
+test,full_LoRA,closed,,accuracy,82.1
+test,full_LoRA,multiple_choice,,accuracy,81.2
+test,full_LoRA,open,400,exact_match,0.25
+test,full_LoRA,open,400,token_f1,6.69
+test,full_LoRA,all,1800,strict_exact_match,63.72
