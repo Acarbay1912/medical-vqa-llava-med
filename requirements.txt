@@ -1,8 +1,0 @@
-# Install native LLaVA-Med first; its dependencies may require compatible versions.
-torch
-transformers
-accelerate
-peft
-bitsandbytes
-datasets
-Pillow
